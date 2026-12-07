@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Your new bathroom | SortMyTrade</title>
+<meta name="description" content="A 3D concept of your new bathroom, prepared by SortMyTrade.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=DM+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root{--bg:#060606;--panel:#0f1011;--line:#24272a;--text:#f5f7f8;--muted:#a5adb3;--green:#24d366;--navy:#0F2A4A}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",system-ui,sans-serif}
+a{color:var(--green)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 28px;border-bottom:1px solid var(--line)}
+.logo{font:700 20px "DM Sans",sans-serif;letter-spacing:-.01em;color:var(--text);text-decoration:none}
+.logo span{color:var(--green)}
+.wa{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:22px;background:var(--green);color:#04130a;font-weight:700;font-size:14px;text-decoration:none}
+.wrap{display:flex;flex-wrap:wrap}
+.left{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;align-self:flex-start;position:sticky;top:0}
+.stage{position:relative;height:min(640px,calc(100vh - 180px));min-height:440px;perspective:1600px;perspective-origin:50% 30%;overflow:hidden;background:radial-gradient(ellipse at 50% 42%,#FFFFFF 0%,#E9E6E0 62%,#CFCAC2 100%)}
+.anchor{position:absolute;left:50%;top:70%;width:0;height:0;transform-style:preserve-3d;transform:scale(1.3)}
+.scene{position:absolute;left:0;top:0;width:0;height:0;transform-style:preserve-3d;transition:transform .7s ease}
+.f{position:absolute;left:0;top:0;transform-origin:0 0}
+.wall{backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.tiles{background:linear-gradient(90deg,rgba(196,191,184,.9) 1px,transparent 1px),linear-gradient(0deg,rgba(196,191,184,.9) 1px,transparent 1px),#F6F5F2;background-size:120px 60px}
+.abs{position:absolute}
+.mk{position:absolute;width:26px;height:26px;border-radius:13px;background:var(--navy);color:#fff;font:700 13px "DM Sans",sans-serif;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 6px rgba(0,0,0,.35)}
+.niche{position:absolute;width:32px;height:62px;background:#E8E5E0;box-shadow:inset 0 7px 12px rgba(0,0,0,.28)}
+.niche i{position:absolute;left:0;top:30px;width:32px;height:3px;background:rgba(170,215,235,.85)}
+.hint{position:absolute;left:20px;right:20px;top:18px;color:#3B4552;font-size:14px;font-weight:500}
+.hint b{display:block;color:#1E8E4C;font-size:12px;letter-spacing:.12em;margin-bottom:4px}
+.bar{display:flex;flex-wrap:wrap;gap:12px 28px;padding:16px 20px;background:var(--panel);border-top:1px solid var(--line)}
+.grp{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.grp>span{font-size:13px;font-weight:600;color:var(--muted);margin-right:4px}
+.btn{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid #3a3f44;background:transparent;color:var(--text);font:500 14px "DM Sans",sans-serif;cursor:pointer}
+.btn[aria-pressed="true"]{background:var(--text);color:#0b0c0d;border-color:var(--text)}
+.btn:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.side{flex:1 1 360px;padding:36px 32px;background:var(--panel);border-left:1px solid var(--line);display:flex;flex-direction:column;gap:20px}
+h1{margin:0;font:600 34px/1.1 Fraunces,Georgia,serif}
+.sub{margin:6px 0 0;color:var(--muted);font-size:14px;line-height:1.5}
+.spec{display:flex;flex-direction:column;gap:12px;margin:0;padding:0;list-style:none}
+.spec li{display:flex;gap:12px;align-items:flex-start}
+.spec .n{flex:0 0 24px;height:24px;border-radius:12px;background:var(--text);color:#0b0c0d;font-weight:700;font-size:12px;display:flex;align-items:center;justify-content:center}
+.spec b{display:block;font-size:14px;font-weight:600}
+.spec small{display:block;color:var(--muted);font-size:13px;line-height:1.4;margin-top:2px}
+.decide{border:1px solid #5b4a1f;background:#1b1608;border-radius:10px;padding:14px 16px}
+.decide b{color:#f2c260;font-size:13px}
+.decide p{margin:6px 0 0;color:#d9cfb8;font-size:13px;line-height:1.5}
+.note{color:#7d858c;font-size:12px;line-height:1.5;margin:0}
+@media (max-width:1300px){.anchor{transform:scale(1.1)}}
+@media (max-width:700px){.wa-long{display:none}.top{padding:14px 16px}.wa{padding:0 14px}.stage{height:420px;min-height:0}.left{position:static}.anchor{top:72%;transform:scale(.78)}.side{padding:28px 16px;border-left:0}h1{font-size:28px}.bar{padding:14px 16px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="https://sortmytrade.com/">Sort<span>My</span>Trade</a>
+  <a class="wa" href="https://wa.me/447459819603" target="_blank" rel="noopener"><span class="wa-long">Questions?</span>WhatsApp Zaino</a>
+</header>
+
+<main class="wrap">
+  <section class="left" aria-label="3D concept of the bathroom">
+    <div class="stage">
+      <div class="anchor"><div class="scene" id="scene">
+
+        <div class="f" style="width:320px;height:260px;transform:translate3d(-160px,0,-130px) rotateX(90deg);background:linear-gradient(90deg,rgba(150,145,138,.9) 1px,transparent 1px),linear-gradient(0deg,rgba(150,145,138,.9) 1px,transparent 1px),linear-gradient(135deg,#CCC7BF,#BDB7AE);background-size:120px 60px,120px 60px,100% 100%">
+          <div class="abs fin-bg" style="left:236px;top:6px;width:78px;height:5px;border-radius:2px"></div>
+        </div>
+
+        <div class="f wall tiles" style="width:320px;height:240px;transform:translate3d(-160px,-240px,-130px)">
+          <div class="abs" id="feature" style="left:78px;top:0;width:146px;height:240px"></div>
+          <div class="abs fin-rad" style="left:24px;top:52px;width:42px;height:172px"></div>
+          <div class="niche" style="left:114px;top:50px"><i></i></div>
+          <div class="niche" style="left:154px;top:50px"><i></i></div>
+          <div class="abs fin-bg" style="left:142px;top:134px;width:16px;height:11px;border-radius:2px"></div>
+          <div class="mk" style="left:190px;top:128px">1</div>
+          <div class="mk" style="left:193px;top:46px">2</div>
+          <div class="mk" style="left:30px;top:22px">3</div>
+          <div class="mk" style="left:262px;top:70px">4</div>
+        </div>
+
+        <div class="f wall tiles" style="width:260px;height:240px;transform:translate3d(-160px,-240px,130px) rotateY(90deg)">
+          <div class="abs" style="left:92px;top:38px;width:86px;height:84px;background:#fff;box-shadow:inset 0 0 0 3px #E2DFDA">
+            <div class="abs" style="left:8px;top:8px;width:70px;height:68px;background:linear-gradient(160deg,#9DB7CC,#5F7C96)"></div>
+          </div>
+          <div class="mk" style="left:30px;top:150px">6</div>
+          <div class="mk" style="left:184px;top:30px">8</div>
+        </div>
+
+        <div class="f wall tiles" style="width:260px;height:240px;transform:translate3d(160px,-240px,-130px) rotateY(-90deg)">
+          <div class="abs" style="left:165px;top:55px;width:62px;height:64px;border-radius:4px;background:linear-gradient(135deg,#DCE4E8,#F7FAFB 45%,#CBD5DB);box-shadow:0 0 16px rgba(255,226,170,.95)"></div>
+          <div class="mk" style="left:126px;top:150px">5</div>
+        </div>
+
+        <div id="objects" style="position:absolute;left:0;top:0;width:0;height:0;transform-style:preserve-3d"></div>
+      </div></div>
+      <p class="hint"><b>3D CONCEPT</b>Front wall removed so you can see in. Use the buttons below to turn the room and try finishes.</p>
+    </div>
+
+    <div class="bar">
+      <div class="grp" role="group" aria-label="View">
+        <span>View</span>
+        <button class="btn" data-k="yaw" data-v="-32">Bath &amp; window</button>
+        <button class="btn" data-k="yaw" data-v="0">Straight on</button>
+        <button class="btn" data-k="yaw" data-v="32">Vanity side</button>
+      </div>
+      <div class="grp" role="group" aria-label="Feature wall tile">
+        <span>Feature wall</span>
+        <button class="btn" data-k="tile" data-v="marble">Marble</button>
+        <button class="btn" data-k="tile" data-v="travertine">Travertine</button>
+        <button class="btn" data-k="tile" data-v="charcoal">Charcoal</button>
+      </div>
+      <div class="grp" role="group" aria-label="Fittings finish">
+        <span>Fittings</span>
+        <button class="btn" data-k="fin" data-v="brass">Brass</button>
+        <button class="btn" data-k="fin" data-v="black">Black</button>
+        <button class="btn" data-k="fin" data-v="chrome">Chrome</button>
+      </div>
+    </div>
+  </section>
+
+  <aside class="side">
+    <div>
+      <h1>Marcelle's new bathroom</h1>
+      <p class="sub">Hale · Products via Bathshack, Cheadle · Measured on site December 2026</p>
+    </div>
+    <ol class="spec">
+      <li><span class="n">1</span><div><b>New toilet wall system</b><small>Flat full-height wall, concealed frame, toilet raised to comfort height.</small></div></li>
+      <li><span class="n">2</span><div><b>Feature wall with recessed niches</b><small>Two niches above the toilet with glass shelves.</small></div></li>
+      <li><span class="n">3</span><div><b>Taller towel radiator, moved left</b><small>Tall towel rail beside the bath.</small></div></li>
+      <li><span class="n">4</span><div><b>Walk-in shower</b><small>Glass screen and rain head. Optional built-in seat with a tiled wet room floor.</small></div></li>
+      <li><span class="n">5</span><div><b>New vanity unit and basin</b><small>Wall-hung unit with countertop basin, under the LED mirror.</small></div></li>
+      <li><span class="n">6</span><div><b>New wall tiles throughout</b><small>Large-format tiles, floor to ceiling.</small></div></li>
+      <li><span class="n">7</span><div><b>New floor tiles</b><small>Running through into the shower.</small></div></li>
+      <li><span class="n">8</span><div><b>Tile trims and finishing</b><small>Clean trims on edges and the window. New taps and shower head optional.</small></div></li>
+    </ol>
+    <div class="decide">
+      <b>Still to decide</b>
+      <p>Shower seat (yes means a tiled wet room floor) · New taps and shower head, or keep · Lighting in the niches · Feature wall tile</p>
+    </div>
+    <p class="note">A concept to help you picture the finished room. Exact layout, tiles and finishes are confirmed on site and with Bathshack. Prepared for you by SortMyTrade.</p>
+  </aside>
+</main>
+
+<script>
+(function () {
+  var state = { yaw: -32, tile: 'marble', fin: 'brass' };
+  var FIN = { brass: '#B08D57', black: '#202124', chrome: '#BFC5CC' };
+  var grid = function (c) { return 'linear-gradient(90deg,' + c + ' 1px,transparent 1px),linear-gradient(0deg,' + c + ' 1px,transparent 1px),'; };
+  var TILE = {
+    marble: grid('rgba(150,138,126,.4)') + 'linear-gradient(118deg,transparent 30%,rgba(160,148,136,.3) 31%,transparent 33%,transparent 58%,rgba(140,130,120,.24) 59%,transparent 60.5%),linear-gradient(64deg,transparent 45%,rgba(170,160,150,.28) 46%,transparent 47.5%,transparent 78%,rgba(150,140,130,.22) 79%,transparent 80%),#F2EFEA',
+    travertine: grid('rgba(150,125,95,.45)') + 'linear-gradient(0deg,transparent 20%,rgba(180,155,120,.35) 21%,transparent 23%,transparent 52%,rgba(240,228,210,.55) 53%,transparent 55%),linear-gradient(0deg,transparent 78%,rgba(170,145,110,.3) 79%,transparent 81%),#D8C6AD',
+    charcoal: grid('rgba(20,20,22,.7)') + 'linear-gradient(118deg,transparent 30%,rgba(220,220,220,.22) 31%,transparent 32.5%,transparent 62%,rgba(220,220,220,.16) 63%,transparent 64%),linear-gradient(64deg,transparent 48%,rgba(220,220,220,.18) 49%,transparent 50.5%),#45484D'
+  };
+  var scene = document.getElementById('scene');
+  var objects = document.getElementById('objects');
+  var feature = document.getElementById('feature');
+
+  function face(w, h, t, bg, r, sh) {
+    var d = document.createElement('div');
+    d.className = 'f';
+    d.style.cssText = 'width:' + w + 'px;height:' + h + 'px;transform:' + t + ';background:' + bg + ';border-radius:' + (r || 0) + ';box-shadow:' + (sh || 'none');
+    objects.appendChild(d);
+  }
+  function box(o) {
+    var w = o.x1 - o.x0, h = o.y1 - o.y0, d = o.z1 - o.z0;
+    var T = function (x, y, z, rot) { return 'translate3d(' + x + 'px,' + y + 'px,' + z + 'px)' + (rot || ''); };
+    face(w, h, T(o.x0, -o.y1, o.z1), o.front);
+    face(w, h, T(o.x1, -o.y1, o.z0, ' rotateY(180deg)'), o.front);
+    face(d, h, T(o.x1, -o.y1, o.z1, ' rotateY(90deg)'), o.side);
+    face(d, h, T(o.x0, -o.y1, o.z0, ' rotateY(-90deg)'), o.side);
+    face(w, d, T(o.x0, -o.y1, o.z0, ' rotateX(90deg)'), o.top, o.r, o.sh);
+  }
+  function draw() {
+    var fin = FIN[state.fin];
+    objects.innerHTML = '';
+    var W2 = '#ECEDEE', W3 = '#DCDEE0', inner = 'inset 0 0 0 6px #FFFFFF, inset 0 8px 16px rgba(0,0,0,.16)', glass = 'rgba(185,218,232,.30)';
+    var F = function (o) { o.front = o.side = o.top = fin; return o; };
+    box({ x0: -152, x1: -84, y0: 0, y1: 58, z0: -94, z1: 76, front: W2, side: W3, top: '#EEF1F3', r: '32px', sh: inner });
+    box(F({ x0: -104, x1: -100, y0: 0, y1: 96, z0: 82, z1: 86 }));
+    box(F({ x0: -104, x1: -100, y0: 92, y1: 96, z0: 66, z1: 82 }));
+    box({ x0: -30, x1: 10, y0: 34, y1: 52, z0: -130, z1: -78, front: W2, side: W3, top: '#FFFFFF', r: '0 0 20px 20px', sh: 'inset 0 -10px 14px rgba(0,0,0,.08)' });
+    box({ x0: 67, x1: 69, y0: 0, y1: 200, z0: -130, z1: -42, front: glass, side: glass, top: fin });
+    box(F({ x0: 66, x1: 70, y0: 0, y1: 202, z0: -44, z1: -40 }));
+    box(F({ x0: 66, x1: 70, y0: 198, y1: 202, z0: -130, z1: -40 }));
+    box(F({ x0: 104, x1: 124, y0: 226, y1: 229, z0: -100, z1: -80 }));
+    box(F({ x0: 112, x1: 116, y0: 229, y1: 232, z0: -130, z1: -90 }));
+    box({ x0: 118, x1: 160, y0: 0, y1: 46, z0: -130, z1: -52, front: '#F4F3F0', side: '#E3E1DC', top: '#EDEBE7' });
+    if (state.yaw > -5) {
+      box({ x0: 112, x1: 160, y0: 40, y1: 88, z0: 24, z1: 106, front: '#F6F6F5', side: '#E4E4E2', top: '#F6F6F5' });
+      box({ x0: 106, x1: 160, y0: 88, y1: 94, z0: 20, z1: 110, front: '#FBFBFA', side: '#E8E8E6', top: '#FBFBFA' });
+      box({ x0: 120, x1: 146, y0: 94, y1: 108, z0: 48, z1: 82, front: W2, side: W3, top: '#EEF1F3', r: '14px', sh: inner });
+      box(F({ x0: 148, x1: 160, y0: 112, y1: 115, z0: 63, z1: 67 }));
+    }
+    feature.style.background = TILE[state.tile];
+    feature.style.backgroundSize = '60px 120px,60px 120px,100% 100%,100% 100%';
+    document.querySelectorAll('.fin-bg').forEach(function (el) { el.style.background = fin; });
+    document.querySelectorAll('.fin-rad').forEach(function (el) {
+      el.style.background = 'repeating-linear-gradient(0deg,' + fin + ' 0 4px,transparent 4px 12px)';
+      el.style.borderLeft = el.style.borderRight = '4px solid ' + fin;
+    });
+    scene.style.transform = 'rotateX(-22deg) rotateY(' + state.yaw + 'deg)';
+    document.querySelectorAll('.btn').forEach(function (b) {
+      b.setAttribute('aria-pressed', String(state[b.dataset.k]) === b.dataset.v ? 'true' : 'false');
+    });
+  }
+  document.querySelectorAll('.btn').forEach(function (b) {
+    b.addEventListener('click', function () {
+      state[b.dataset.k] = b.dataset.k === 'yaw' ? Number(b.dataset.v) : b.dataset.v;
+      draw();
+    });
+  });
+  draw();
+})();
+</script>
+</body>
+</html>
